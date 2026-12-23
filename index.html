@@ -31,8 +31,8 @@
 
     [data-theme="inci"] {
       --bg: #F6F5F0;
-      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(184, 150, 74, 0.12), transparent 70%);
-      --surface: rgba(255, 255, 255, 0.86);
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(20, 20, 24, 0.05), transparent 70%);
+      --surface: rgba(255, 255, 255, 0.9);
       --surface-solid: #FFFFFF;
       --surface-hover: #FFFFFF;
       --border: rgba(20, 20, 24, 0.09);
@@ -41,43 +41,9 @@
       --text-muted: #5F5E59;
       --primary: #18181B;
       --on-primary: #FFFFFF;
-      --accent: #A67C2E;
+      --accent: #18181B;
       --pill-bg: rgba(20, 20, 24, 0.06);
       --shadow: 0 18px 44px rgba(24, 24, 27, 0.08);
-    }
-
-    [data-theme="zumrut"] {
-      --bg: #071A12;
-      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.15), transparent 70%);
-      --surface: rgba(14, 41, 29, 0.82);
-      --surface-solid: #0E291D;
-      --surface-hover: rgba(19, 56, 39, 0.92);
-      --border: rgba(212, 175, 55, 0.18);
-      --border-strong: rgba(212, 175, 55, 0.38);
-      --text: #F2F7F4;
-      --text-muted: #9AB8A9;
-      --primary: #D4AF37;
-      --on-primary: #071A12;
-      --accent: #E7C86B;
-      --pill-bg: rgba(212, 175, 55, 0.12);
-      --shadow: 0 24px 60px rgba(2, 12, 8, 0.6);
-    }
-
-    [data-theme="gece"] {
-      --bg: #090E1A;
-      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(226, 194, 117, 0.14), transparent 70%);
-      --surface: rgba(18, 26, 43, 0.82);
-      --surface-solid: #121A2B;
-      --surface-hover: rgba(25, 36, 58, 0.92);
-      --border: rgba(226, 194, 117, 0.16);
-      --border-strong: rgba(226, 194, 117, 0.35);
-      --text: #F0F4FA;
-      --text-muted: #98A6BE;
-      --primary: #E2C275;
-      --on-primary: #090E1A;
-      --accent: #E2C275;
-      --pill-bg: rgba(226, 194, 117, 0.11);
-      --shadow: 0 24px 60px rgba(3, 6, 14, 0.65);
     }
 
     * {
@@ -219,10 +185,8 @@
       transform: scale(1.08);
     }
 
-    .theme-btn[data-t="ihram"] { background: linear-gradient(135deg, #000000 50%, #2a2a2e 50%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.28); }
-    .theme-btn[data-t="inci"] { background: linear-gradient(135deg, #F6F5F0 50%, #D9D5C9 50%); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.18); }
-    .theme-btn[data-t="zumrut"] { background: linear-gradient(135deg, #071A12 50%, #D4AF37 50%); }
-    .theme-btn[data-t="gece"] { background: linear-gradient(135deg, #090E1A 50%, #E2C275 50%); }
+    .theme-btn[data-t="ihram"] { background: #000000; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.35); }
+    .theme-btn[data-t="inci"] { background: #F6F5F0; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.22); }
 
     .container {
       max-width: 1040px;
@@ -525,26 +489,36 @@
     }
 
     footer {
-      margin-top: 64px;
-      padding: 32px 0 48px;
+      margin-top: 72px;
       border-top: 1px solid var(--border);
-      text-align: center;
+      background: color-mix(in srgb, var(--surface-solid) 45%, transparent);
+    }
+
+    .footer-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
       color: var(--text-muted);
       font-size: 13px;
     }
 
     .footer-links {
       display: flex;
-      justify-content: center;
-      gap: 18px;
+      align-items: center;
+      gap: 20px;
       flex-wrap: wrap;
-      margin-top: 10px;
     }
 
     .footer-links a {
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 500;
+      transition: color 0.2s;
     }
 
     .footer-links a:hover {
@@ -554,6 +528,7 @@
     @media (max-width: 640px) {
       .hero { padding: 48px 0 32px; }
       .topbar { justify-content: center; }
+      .footer-inner { justify-content: center; text-align: center; }
     }
   </style>
 </head>
@@ -576,10 +551,8 @@
           <button class="lang-btn" data-lang="id">ID</button>
         </div>
         <div class="control-group" aria-label="Theme">
-          <button class="theme-btn" data-t="ihram" title="Ihram"></button>
-          <button class="theme-btn" data-t="inci" title="Pearl"></button>
-          <button class="theme-btn" data-t="zumrut" title="Emerald"></button>
-          <button class="theme-btn" data-t="gece" title="Midnight"></button>
+          <button class="theme-btn" data-t="ihram" title="Dark"></button>
+          <button class="theme-btn" data-t="inci" title="Light"></button>
         </div>
       </div>
     </nav>
@@ -659,12 +632,14 @@
     </section>
   </main>
 
-  <footer class="container">
-    <p id="t-footer-copy"></p>
-    <div class="footer-links">
-      <a href="privacy.html" id="t-f-priv"></a>
-      <a href="#support" id="t-f-support"></a>
-      <a href="app-ads.txt" target="_blank">app-ads.txt</a>
+  <footer>
+    <div class="footer-inner">
+      <p id="t-footer-copy"></p>
+      <div class="footer-links">
+        <a href="privacy.html" id="t-f-priv"></a>
+        <a href="#support" id="t-f-support"></a>
+        <a href="app-ads.txt" target="_blank">app-ads.txt</a>
+      </div>
     </div>
   </footer>
 
@@ -907,10 +882,11 @@
     }
 
     function applyTheme(theme) {
-      document.documentElement.dataset.theme = theme;
-      localStorage.setItem("zikra_theme", theme);
+      const valid = theme === "inci" ? "inci" : "ihram";
+      document.documentElement.dataset.theme = valid;
+      localStorage.setItem("zikra_theme", valid);
       document.querySelectorAll(".theme-btn").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.t === theme);
+        btn.classList.toggle("active", btn.dataset.t === valid);
       });
     }
 
