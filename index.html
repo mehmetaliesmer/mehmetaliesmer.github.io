@@ -1,217 +1,928 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en" data-theme="ihram" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zikra - Zikirmatik & Ezan Vakitleri | MAE Studio</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📿</text></svg>">
-    <style>
-        :root {
-            --bg-primary: #0f141c;
-            --bg-secondary: #18202c;
-            --accent-gold: #e6b800;
-            --accent-gold-light: #ffd700;
-            --text-main: #f0f4f8;
-            --text-muted: #94a3b8;
-            --border-color: #263345;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 24px 20px;
-        }
-        header {
-            text-align: center;
-            padding: 50px 0 30px;
-            border-bottom: 1px solid var(--border-color);
-        }
-        .logo-badge {
-            display: inline-block;
-            font-size: 56px;
-            margin-bottom: 12px;
-            filter: drop-shadow(0 4px 12px rgba(230, 184, 0, 0.3));
-        }
-        h1 {
-            font-size: 36px;
-            font-weight: 800;
-            background: linear-gradient(135deg, #ffffff 0%, var(--accent-gold-light) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 8px;
-        }
-        .subtitle {
-            color: var(--text-muted);
-            font-size: 18px;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-        .dev-badge {
-            margin-top: 12px;
-            display: inline-block;
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            padding: 4px 14px;
-            border-radius: 20px;
-            font-size: 13px;
-            color: var(--accent-gold);
-            font-weight: 600;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 20px;
-            margin: 40px 0;
-        }
-        .card {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 24px;
-            transition: transform 0.2s, border-color 0.2s;
-        }
-        .card:hover {
-            transform: translateY(-3px);
-            border-color: var(--accent-gold);
-        }
-        .card-icon {
-            font-size: 32px;
-            margin-bottom: 12px;
-        }
-        .card h3 {
-            font-size: 19px;
-            margin-bottom: 8px;
-            color: #ffffff;
-        }
-        .card p {
-            color: var(--text-muted);
-            font-size: 14px;
-        }
-        .section-box {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 30px;
-            margin-bottom: 30px;
-        }
-        .section-box h2 {
-            font-size: 22px;
-            margin-bottom: 14px;
-            color: var(--accent-gold);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .contact-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: linear-gradient(135deg, #e6b800, #b38f00);
-            color: #000000;
-            text-decoration: none;
-            padding: 12px 24px;
-            border-radius: 10px;
-            font-weight: 700;
-            font-size: 15px;
-            margin-top: 14px;
-            transition: opacity 0.2s;
-        }
-        .contact-btn:hover {
-            opacity: 0.9;
-        }
-        footer {
-            text-align: center;
-            padding: 40px 0;
-            color: var(--text-muted);
-            font-size: 13px;
-            border-top: 1px solid var(--border-color);
-        }
-        footer a {
-            color: var(--accent-gold);
-            text-decoration: none;
-        }
-        ul {
-            margin-left: 20px;
-            color: var(--text-muted);
-            font-size: 14px;
-            margin-top: 10px;
-        }
-        li {
-            margin-bottom: 6px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zikra — Quran, Hadith &amp; Dhikr | MAE Studio</title>
+  <meta name="description" content="Zikra Quran and Zikra Zikirmatik by MAE Studio — Read and listen to the Holy Quran, authentic Hadiths, 99 Names of Allah, and Prayer Times in a calm, refined design.">
+  <link rel="icon" type="image/png" href="assets/zikra-quran-icon.png">
+  <link rel="apple-touch-icon" href="assets/zikra-quran-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root,
+    [data-theme="ihram"] {
+      --bg: #000000;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 255, 255, 0.08), transparent 70%);
+      --surface: rgba(20, 20, 23, 0.82);
+      --surface-solid: #111114;
+      --surface-hover: rgba(32, 32, 37, 0.9);
+      --border: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.24);
+      --text: #F5F5F7;
+      --text-muted: #9B9BA3;
+      --primary: #FFFFFF;
+      --on-primary: #0A0A0B;
+      --accent: #D4AF37;
+      --pill-bg: rgba(255, 255, 255, 0.07);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    [data-theme="inci"] {
+      --bg: #F6F5F0;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(184, 150, 74, 0.12), transparent 70%);
+      --surface: rgba(255, 255, 255, 0.86);
+      --surface-solid: #FFFFFF;
+      --surface-hover: #FFFFFF;
+      --border: rgba(20, 20, 24, 0.09);
+      --border-strong: rgba(20, 20, 24, 0.22);
+      --text: #161618;
+      --text-muted: #5F5E59;
+      --primary: #18181B;
+      --on-primary: #FFFFFF;
+      --accent: #A67C2E;
+      --pill-bg: rgba(20, 20, 24, 0.06);
+      --shadow: 0 18px 44px rgba(24, 24, 27, 0.08);
+    }
+
+    [data-theme="zumrut"] {
+      --bg: #071A12;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.15), transparent 70%);
+      --surface: rgba(14, 41, 29, 0.82);
+      --surface-solid: #0E291D;
+      --surface-hover: rgba(19, 56, 39, 0.92);
+      --border: rgba(212, 175, 55, 0.18);
+      --border-strong: rgba(212, 175, 55, 0.38);
+      --text: #F2F7F4;
+      --text-muted: #9AB8A9;
+      --primary: #D4AF37;
+      --on-primary: #071A12;
+      --accent: #E7C86B;
+      --pill-bg: rgba(212, 175, 55, 0.12);
+      --shadow: 0 24px 60px rgba(2, 12, 8, 0.6);
+    }
+
+    [data-theme="gece"] {
+      --bg: #090E1A;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(226, 194, 117, 0.14), transparent 70%);
+      --surface: rgba(18, 26, 43, 0.82);
+      --surface-solid: #121A2B;
+      --surface-hover: rgba(25, 36, 58, 0.92);
+      --border: rgba(226, 194, 117, 0.16);
+      --border-strong: rgba(226, 194, 117, 0.35);
+      --text: #F0F4FA;
+      --text-muted: #98A6BE;
+      --primary: #E2C275;
+      --on-primary: #090E1A;
+      --accent: #E2C275;
+      --pill-bg: rgba(226, 194, 117, 0.11);
+      --shadow: 0 24px 60px rgba(3, 6, 14, 0.65);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image: var(--bg-glow);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    html[dir="rtl"] body {
+      font-family: 'Outfit', 'Amiri', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .topbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
+
+    .brand-wordmark {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 25px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .control-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .lang-btn:hover {
+      color: var(--text);
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .theme-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.2s, border-color 0.2s;
+      position: relative;
+    }
+
+    .theme-btn:hover {
+      transform: scale(1.1);
+    }
+
+    .theme-btn.active {
+      border-color: var(--accent);
+      transform: scale(1.08);
+    }
+
+    .theme-btn[data-t="ihram"] { background: linear-gradient(135deg, #000000 50%, #2a2a2e 50%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.28); }
+    .theme-btn[data-t="inci"] { background: linear-gradient(135deg, #F6F5F0 50%, #D9D5C9 50%); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.18); }
+    .theme-btn[data-t="zumrut"] { background: linear-gradient(135deg, #071A12 50%, #D4AF37 50%); }
+    .theme-btn[data-t="gece"] { background: linear-gradient(135deg, #090E1A 50%, #E2C275 50%); }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 72px 0 48px;
+    }
+
+    .hero-icon-wrap {
+      display: inline-flex;
+      padding: 6px;
+      border-radius: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero-icon {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(42px, 7vw, 68px);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: -0.01em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 em {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    html[dir="rtl"] .hero h1,
+    html[dir="rtl"] .hero h1 em {
+      font-family: 'Amiri', serif;
+      font-style: normal;
+    }
+
+    .hero-sub {
+      max-width: 640px;
+      margin: 0 auto 30px;
+      color: var(--text-muted);
+      font-size: 17px;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s, opacity 0.2s, border-color 0.2s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .btn-ghost {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+    }
+
+    .section-head {
+      margin: 48px 0 22px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    html[dir="rtl"] .section-head h2 {
+      font-family: 'Amiri', serif;
+      font-size: 32px;
+    }
+
+    .section-head span {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.25s, transform 0.25s;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .app-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+    }
+
+    .app-card-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-card-top img {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .app-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .app-card h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    html[dir="rtl"] .app-card h3 {
+      font-family: 'Amiri', serif;
+      font-size: 25px;
+    }
+
+    .app-card p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .chip {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .feature-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .feature-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .feature-card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 7px;
+    }
+
+    .feature-card p {
+      font-size: 13.8px;
+      color: var(--text-muted);
+    }
+
+    .info-panel {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .info-panel h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    html[dir="rtl"] .info-panel h3 {
+      font-family: 'Amiri', serif;
+      font-size: 24px;
+    }
+
+    .info-panel p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .inline-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .inline-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 48px 0 32px; }
+      .topbar { justify-content: center; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="logo-badge">📿</div>
-            <h1>Zikra</h1>
-            <p class="subtitle">Gelişmiş Zikirmatik, Diyanet Uyumlu Ezan Vakitleri & Kıble Pusulası</p>
-            <span class="dev-badge">MAE Studio</span>
-        </header>
+  <div class="topbar-wrap">
+    <nav class="topbar">
+      <a class="brand" href="index.html">
+        <img src="assets/zikra-quran-icon.png" alt="Zikra">
+        <span>
+          <span class="brand-wordmark">zikra</span>
+          <span class="brand-sub">MAE Studio</span>
+        </span>
+      </a>
+      <div class="controls">
+        <div class="control-group" aria-label="Language">
+          <button class="lang-btn" data-lang="tr">TR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">العربية</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+          <button class="lang-btn" data-lang="id">ID</button>
+        </div>
+        <div class="control-group" aria-label="Theme">
+          <button class="theme-btn" data-t="ihram" title="Ihram"></button>
+          <button class="theme-btn" data-t="inci" title="Pearl"></button>
+          <button class="theme-btn" data-t="zumrut" title="Emerald"></button>
+          <button class="theme-btn" data-t="gece" title="Midnight"></button>
+        </div>
+      </div>
+    </nav>
+  </div>
 
-        <main>
-            <div class="grid">
-                <div class="card">
-                    <div class="card-icon">🎯</div>
-                    <h3>Akıllı Zikirmatik</h3>
-                    <p>Günlük, haftalık ve esmâ-i hüsnâ zikirlerini çekin, özel hedefler belirleyin ve haptik titreşim desteğiyle odaklanın.</p>
-                </div>
-                <div class="card">
-                    <div class="card-icon">🕌</div>
-                    <h3>Ezan Vakitleri & Bildirimler</h3>
-                    <p>Diyanet İşleri takvimiyle tam uyumlu vakitler. Ezan vakti ve 45 dakika öncesi hatırlatma bildirimleri.</p>
-                </div>
-                <div class="card">
-                    <div class="card-icon">🧭</div>
-                    <h3>Hassas Kıble Pusulası</h3>
-                    <p>Manyetik sensör desteğiyle dünyanın her yerinde Kâbe yönünü anında ve yüksek doğrulukla tespit edin.</p>
-                </div>
-                <div class="card">
-                    <div class="card-icon">📖</div>
-                    <h3>Kur'an-ı Kerim & Dualar</h3>
-                    <p>Âyet-i Kerîmeler, hadisler ve sahih dualarla maneviyatınızı zenginleştiren günlük içerikler.</p>
-                </div>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-icon-wrap">
+        <img class="hero-icon" src="assets/zikra-quran-icon.png" alt="Zikra Quran Icon">
+      </div>
+      <div><span class="eyebrow" id="t-eyebrow"></span></div>
+      <h1 id="t-hero-title"></h1>
+      <p class="hero-sub" id="t-hero-sub"></p>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary" id="t-cta-apps"></a>
+        <a href="privacy.html" class="btn btn-ghost" id="t-cta-privacy"></a>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="section-head">
+        <h2 id="t-apps-title"></h2>
+        <span id="t-apps-sub"></span>
+      </div>
+      <div class="apps-grid">
+        <article class="app-card">
+          <div class="app-card-top">
+            <img src="assets/zikra-quran-icon.png" alt="Zikra Quran">
+            <div>
+              <span class="app-tag" id="t-q-tag"></span>
+              <h3 id="t-q-title"></h3>
             </div>
+          </div>
+          <p id="t-q-desc"></p>
+          <div class="chip-list" id="t-q-chips"></div>
+        </article>
 
-            <!-- Destek / İletişim (Support URL) -->
-            <div class="section-box" id="destek">
-                <h2>📩 Destek & İletişim (Support)</h2>
-                <p>Uygulamamızla ilgili soru, öneri veya destek talepleriniz için bize dilediğiniz zaman e-posta gönderebilirsiniz. En kısa sürede geri dönüş yapılacaktır.</p>
-                <a href="mailto:maecrafty@gmail.com" class="contact-btn">E-posta Gönder: maecrafty@gmail.com</a>
+        <article class="app-card">
+          <div class="app-card-top">
+            <img src="assets/zikra-zikirmatik-icon.png" alt="Zikra Zikirmatik">
+            <div>
+              <span class="app-tag" id="t-z-tag"></span>
+              <h3 id="t-z-title"></h3>
             </div>
+          </div>
+          <p id="t-z-desc"></p>
+          <div class="chip-list" id="t-z-chips"></div>
+        </article>
+      </div>
+    </section>
 
-            <!-- Gizlilik Politikası (Privacy Policy) -->
-            <div class="section-box" id="gizlilik">
-                <h2>🔒 Gizlilik Politikası (Privacy Policy)</h2>
-                <p>MAE Studio olarak kullanıcılarımızın gizliliğine azami önem veriyoruz:</p>
-                <ul>
-                    <li><strong>Kişisel Veri:</strong> Zikra uygulaması ad, soyad, e-posta veya kimlik bilgisi gibi kişisel verilerinizi toplamaz ve sunucularında saklamaz.</li>
-                    <li><strong>Konum Bilgisi:</strong> Konum veriniz yalnızca namaz vakitlerinin ve kıble yönünün doğru hesaplanabilmesi amacıyla cihazınızda anlık olarak işlenir; hiçbir harici sunucuya aktarılmaz veya kaydedilmez.</li>
-                    <li><strong>Zikir Kayıtları:</strong> Çektiğiniz zikirler ve sayaç verileri yalnızca kendi cihazınızda (yerel hafızada) saklanır.</li>
-                    <li><strong>Reklam Hizmetleri:</strong> Uygulamamızda Google AdMob reklam altyapısı kullanılmaktadır. Reklam gösterimi standart Google Gizlilik İlkelerine tabidir.</li>
-                </ul>
-                <a href="privacy.html" style="display: inline-block; margin-top: 14px; color: var(--accent-gold); font-weight: 600; text-decoration: underline;">Detaylı Gizlilik Politikasını Görüntüle →</a>
-            </div>
-        </main>
+    <section>
+      <div class="section-head">
+        <h2 id="t-feat-title"></h2>
+        <span id="t-feat-sub"></span>
+      </div>
+      <div class="features-grid" id="t-features"></div>
+    </section>
 
-        <footer>
-            <p>© 2026 <strong>MAE Studio</strong>. Tüm hakları saklıdır.</p>
-            <p style="margin-top: 8px;"><a href="app-ads.txt" target="_blank">app-ads.txt</a> • <a href="privacy.html">Gizlilik Politikası</a> • <a href="#destek">Destek</a></p>
-        </footer>
+    <section class="info-panel" id="support">
+      <div>
+        <h3 id="t-sources-title"></h3>
+        <p id="t-sources-desc"></p>
+        <a class="inline-link" href="https://quranenc.com" target="_blank" rel="noopener">QuranEnc.com</a> ·
+        <a class="inline-link" href="https://hadeethenc.com" target="_blank" rel="noopener">HadeethEnc.com</a>
+      </div>
+      <div>
+        <h3 id="t-support-title"></h3>
+        <p id="t-support-desc"></p>
+        <a class="btn btn-primary" href="mailto:maecrafty@gmail.com">maecrafty@gmail.com</a>
+      </div>
+      <div>
+        <h3 id="t-priv-title"></h3>
+        <p id="t-priv-desc"></p>
+        <a class="inline-link" href="privacy.html" id="t-priv-link"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p id="t-footer-copy"></p>
+    <div class="footer-links">
+      <a href="privacy.html" id="t-f-priv"></a>
+      <a href="#support" id="t-f-support"></a>
+      <a href="app-ads.txt" target="_blank">app-ads.txt</a>
     </div>
+  </footer>
+
+  <script>
+    const COPY = {
+      en: {
+        title: "Zikra — Quran, Hadith & Dhikr | MAE Studio",
+        eyebrow: "MAE Studio · Spiritual Companion",
+        heroTitle: "Quiet clarity for <em>Quran &amp; Remembrance</em>",
+        heroSub: "Thoughtfully crafted Islamic applications built for calm reading, authentic learning, and daily remembrance—free from clutter.",
+        ctaApps: "Explore Zikra Apps",
+        ctaPrivacy: "Privacy Policy",
+        appsTitle: "The Zikra Collection",
+        appsSub: "Designed with calm typography & 12 serene themes",
+        qTag: "iOS · 5 Languages",
+        qTitle: "Zikra Quran: Audio & Hadith",
+        qDesc: "Read all 114 surahs with Arabic script, transliteration, trusted translations, verse-by-verse Tafsir, renowned reciters, verified Hadiths, and the 99 Names of Allah.",
+        qChips: ["114 Surahs & Audio", "Tafsir & Transliteration", "Authentic Hadiths", "99 Names of Allah", "12 Calm Themes"],
+        zTag: "iOS & Android",
+        zTitle: "Zikra: Dhikr & Prayer Times",
+        zDesc: "A refined smart tasbih counter with haptic feedback, accurate prayer times and notifications, and a precision Qibla compass.",
+        zChips: ["Smart Tasbih", "Prayer Times", "Qibla Compass", "Daily Goals"],
+        featTitle: "Crafted for Focus",
+        featSub: "Every detail designed with reverence",
+        features: [
+          ["01", "Distraction-Free Reading", "Tap once to enter full-screen Quran mode with subtle audio-reactive ambient glow and customizable typography."],
+          ["02", "Verified Sources", "Quran translations and Tafsir from QuranEnc.com and authentic Hadiths from HadeethEnc.com (IslamHouse.com), completely free."],
+          ["03", "Shareable Cards", "Save or share refined verse, Hadith, and Asma ul Husna cards in three curated styles with a single tap."],
+          ["04", "Privacy First", "No accounts, no tracking. Your reading progress, bookmarks, and dhikr counts stay privately on your device."]
+        ],
+        sourcesTitle: "Trusted Content Sources",
+        sourcesDesc: "Quran translations and Tafsir are provided faithfully via QuranEnc.com, and authentic Hadiths via HadeethEnc.com (IslamHouse.com).",
+        supportTitle: "Support & Contact",
+        supportDesc: "Have feedback, a question, or a translation note? Reach out directly and we will respond promptly.",
+        privTitle: "Privacy & Transparency",
+        privDesc: "No personal account required. Read our full 5-language Privacy Policy covering Zikra Quran and Zikra Zikirmatik.",
+        privLink: "Read full Privacy Policy →",
+        footerCopy: "© 2026 MAE Studio. All rights reserved.",
+        fPriv: "Privacy Policy",
+        fSupport: "Support"
+      },
+      tr: {
+        title: "Zikra — Kur'an, Hadis & Zikirmatik | MAE Studio",
+        eyebrow: "MAE Studio · Huzurlu İbadet Ailesi",
+        heroTitle: "Kur'an ve Zikir için <em>sade bir huzur</em>",
+        heroSub: "Göz yormayan tipografi, güvenilir kaynaklar ve sakin arayüzlerle tasarlanmış İslami uygulamalar.",
+        ctaApps: "Zikra Uygulamaları",
+        ctaPrivacy: "Gizlilik Politikası",
+        appsTitle: "Zikra Ailesi",
+        appsSub: "12 sakin tema ve dingin okuma deneyimi",
+        qTag: "iOS · 5 Dil",
+        qTitle: "Zikra Kur'an: Sesli & Hadis",
+        qDesc: "114 surenin tamamı, Arapça hat, okunuş, güvenilir meal ve ayet bazlı tefsir, seçkin kârilerle sesli dinleme, sahih hadisler ve Esmaül Hüsna tek çatı altında.",
+        qChips: ["114 Sure & Sesli Dinleme", "Meal & Tefsir", "Sahih Hadisler", "Esmaül Hüsna", "12 Sakin Tema"],
+        zTag: "iOS & Android",
+        zTitle: "Zikra: Zikirmatik & Ezan Vakitleri",
+        zDesc: "Haptik titreşimli akıllı zikirmatik, Diyanet uyumlu ezan vakitleri, hatırlatma bildirimleri ve hassas Kıble pusulası.",
+        zChips: ["Akıllı Zikirmatik", "Ezan Vakitleri", "Kıble Pusulası", "Günlük Hedefler"],
+        featTitle: "Odaklanmak İçin Tasarlandı",
+        featSub: "Her detay özenle ve sadelikle kurgulandı",
+        features: [
+          ["01", "Tam Ekran Okuma Modu", "Tek dokunuşla dikkat dağıtmayan saf Mushaf görünümüne geçin; sese duyarlı yumuşak ışık ve uyku zamanlayıcısıyla dinleyin."],
+          ["02", "Güvenilir Kaynaklar", "Kur'an mealleri ve tefsirler QuranEnc.com'dan, sahih hadisler HadeethEnc.com'dan (IslamHouse.com) eksiksiz ve ücretsiz sunulur."],
+          ["03", "Şık Paylaşım Kartları", "Ayet, hadis ve Esmaül Hüsna içeriklerini üç özel kart temasıyla tek dokunuşta kaydedin veya paylaşın."],
+          ["04", "Gizlilik Önceliğimiz", "Üyelik yok, takip yok. Hatim ilerlemeniz, yer imleriniz ve zikir kayıtlarınız yalnızca kendi cihazınızda saklanır."]
+        ],
+        sourcesTitle: "Güvenilir İçerik Kaynakları",
+        sourcesDesc: "Kur'an mealleri ve tefsirler QuranEnc.com, sahih hadisler ise HadeethEnc.com (IslamHouse.com) üzerinden aslına sadık şekilde sunulmaktadır.",
+        supportTitle: "Destek & İletişim",
+        supportDesc: "Öneri, geri bildirim veya destek talepleriniz için bize dilediğiniz zaman e-posta gönderebilirsiniz.",
+        privTitle: "Gizlilik & Şeffaflık",
+        privDesc: "Kişisel hesap gerektirmez. Zikra Kur'an ve Zikra Zikirmatik için 5 dildeki detaylı gizlilik politikamızı inceleyin.",
+        privLink: "Gizlilik Politikasını Oku →",
+        footerCopy: "© 2026 MAE Studio. Tüm hakları saklıdır.",
+        fPriv: "Gizlilik Politikası",
+        fSupport: "Destek"
+      },
+      ar: {
+        title: "ذكرى — القرآن والحديث والذكر | MAE Studio",
+        eyebrow: "MAE Studio · رفيقك اليومي للعبادة",
+        heroTitle: "سكينة وصفاء في <em>تلاوة القرآن والذكر</em>",
+        heroSub: "تطبيقات إسلامية مصممة بعناية وهدوء لقراءة القرآن الكريم والأحاديث الصحيحة والأذكار اليومية بعيداً عن التشتيت.",
+        ctaApps: "استكشف تطبيقات ذكرى",
+        ctaPrivacy: "سياسة الخصوصية",
+        appsTitle: "مجموعة تطبيقات ذكرى",
+        appsSub: "مصممة بخطوط واضحة و12 سمة هادئة",
+        qTag: "iOS · 5 لغات",
+        qTitle: "ذكرى القرآن: تلاوة وحديث",
+        qDesc: "اقرأ واستمع إلى جميع سور القرآن الكريم الـ 114 مع التفسير الموثوق، الأحاديث الصحيحة المصنفة، وأسماء الله الحسنى بتصميم هادئ.",
+        qChips: ["114 سورة وتلاوة صوتية", "تفسير الآيات", "أحاديث صحيحة", "أسماء الله الحسنى", "12 سمة هادئة"],
+        zTag: "iOS & Android",
+        zTitle: "ذكرى: مسبحة ومواقيت الصلاة",
+        zDesc: "مسبحة ذكية مع اهتزاز لمسي، مواقيت صلاة دقيقة مع تنبيهات، وبوصلة قبلة عالية الدقة.",
+        zChips: ["مسبحة ذكية", "مواقيت الصلاة", "بوصلة القبلة", "أهداف يومية"],
+        featTitle: "صُمّم للخشوع والتركيز",
+        featSub: "كل تفصيل بُني بعناية ووقار",
+        features: [
+          ["01", "وضع قراءة بملء الشاشة", "بلمسة واحدة ادخل إلى وضع القراءة الهادئ مع مؤقت للنوم وتخصيص كامل لحجم الخط."],
+          ["02", "مصادر موثوقة ومجانية", "الترجمات والتفاسير من QuranEnc.com والأحاديث الصحيحة من HadeethEnc.com (IslamHouse.com) مجاناً للجميع."],
+          ["03", "بطاقات مشاركة أنيقة", "احفظ وشارك الآيات والأحاديث وأسماء الله الحسنى في بطاقات مصممة بثلاث سمات راقية."],
+          ["04", "الخصوصية أولاً", "لا حاجة لتسجيل حساب ولا تتبع. تقدم الختمة والمفضلة وعدد الأذكار محفوظة على جهازك فقط."]
+        ],
+        sourcesTitle: "المصادر المعتمدة",
+        sourcesDesc: "تُعرض التفاسير والترجمات عبر QuranEnc.com والأحاديث الصحيحة عبر HadeethEnc.com (IslamHouse.com) بأمانة تامة.",
+        supportTitle: "الدعم والتواصل",
+        supportDesc: "لأي استفسار أو ملاحظة أو طلب دعم، تواصل معنا مباشرة عبر البريد الإلكتروني.",
+        privTitle: "الخصوصية والشفافية",
+        privDesc: "لا نجمع بيانات شخصية. اطلع على سياسة الخصوصية الكاملة لتطبيقات ذكرى بخمس لغات.",
+        privLink: "اقرأ سياسة الخصوصية ←",
+        footerCopy: "© 2026 MAE Studio. جميع الحقوق محفوظة.",
+        fPriv: "سياسة الخصوصية",
+        fSupport: "الدعم"
+      },
+      de: {
+        title: "Zikra — Koran, Hadith & Dhikr | MAE Studio",
+        eyebrow: "MAE Studio · Ruhige spirituelle Begleitung",
+        heroTitle: "Stille Klarheit für <em>Koran &amp; Gedenken</em>",
+        heroSub: "Sorgfältig gestaltete islamische Apps für ruhiges Lesen, vertrauenswürdiges Wissen und tägliches Gedenken—ohne Ablenkung.",
+        ctaApps: "Zikra Apps entdecken",
+        ctaPrivacy: "Datenschutz",
+        appsTitle: "Die Zikra-Kollektion",
+        appsSub: "Mit ruhiger Typografie & 12 harmonischen Themes",
+        qTag: "iOS · 5 Sprachen",
+        qTitle: "Zikra Quran: Audio & Hadith",
+        qDesc: "Lies und höre alle 114 Suren mit arabischer Schrift, Aussprache, geprüften Übersetzungen, Tafsir, authentischen Hadithen und den 99 Namen Allahs.",
+        qChips: ["114 Suren & Audio", "Tafsir & Aussprache", "Authentische Hadithe", "99 Namen Allahs", "12 ruhige Themes"],
+        zTag: "iOS & Android",
+        zTitle: "Zikra: Tasbih & Gebetszeiten",
+        zDesc: "Ein moderner Dhikr-Zähler mit haptischem Feedback, präzisen Gebetszeiten mit Benachrichtigungen und einem Qibla-Kompass.",
+        zChips: ["Smarter Tasbih", "Gebetszeiten", "Qibla-Kompass", "Tagesziele"],
+        featTitle: "Gemacht für Konzentration",
+        featSub: "Jedes Detail mit Respekt gestaltet",
+        features: [
+          ["01", "Ablenkungsfreier Lesemodus", "Ein Tippen genügt für den Vollbild-Koranmodus mit sanftem Audio-Leuchten und Sleep-Timer."],
+          ["02", "Vertrauenswürdige Quellen", "Koranübersetzungen und Tafsir über QuranEnc.com sowie authentische Hadithe über HadeethEnc.com (IslamHouse.com)—dauerhaft kostenlos."],
+          ["03", "Elegante Teilkarten", "Speichere oder teile Verse, Hadithe und die 99 Namen Allahs als stilvolle Karten in drei Designs."],
+          ["04", "Datenschutz zuerst", "Kein Konto, kein Tracking. Dein Lesefortschritt, Lesezeichen und Dhikr-Zähler bleiben privat auf deinem Gerät."]
+        ],
+        sourcesTitle: "Verlässliche Inhaltsquellen",
+        sourcesDesc: "Koranübersetzungen und Tafsir stammen von QuranEnc.com, authentische Hadithe von HadeethEnc.com (IslamHouse.com).",
+        supportTitle: "Support & Kontakt",
+        supportDesc: "Fragen, Feedback oder Hinweise? Schreib uns direkt per E-Mail—wir antworten schnellstmöglich.",
+        privTitle: "Datenschutz & Transparenz",
+        privDesc: "Kein Benutzerkonto erforderlich. Lies unsere vollständige Datenschutzerklärung in 5 Sprachen.",
+        privLink: "Datenschutzerklärung lesen →",
+        footerCopy: "© 2026 MAE Studio. Alle Rechte vorbehalten.",
+        fPriv: "Datenschutz",
+        fSupport: "Support"
+      },
+      id: {
+        title: "Zikra — Al-Quran, Hadits & Dzikir | MAE Studio",
+        eyebrow: "MAE Studio · Sahabat Ibadah Harian",
+        heroTitle: "Ketenangan dalam <em>Al-Quran &amp; Dzikir</em>",
+        heroSub: "Aplikasi Islami yang dirancang dengan tenang dan rapi untuk membaca Al-Quran, hadits shahih, dan dzikir harian tanpa gangguan.",
+        ctaApps: "Jelajahi Aplikasi Zikra",
+        ctaPrivacy: "Kebijakan Privasi",
+        appsTitle: "Koleksi Zikra",
+        appsSub: "Tipografi nyaman & 12 tema menenangkan",
+        qTag: "iOS · 5 Bahasa",
+        qTitle: "Zikra Quran: Audio & Hadits",
+        qDesc: "Baca dan dengarkan 114 surah lengkap dengan teks Arab, transliterasi, terjemahan terpercaya, tafsir per ayat, hadits shahih, dan 99 Asmaul Husna.",
+        qChips: ["114 Surah & Audio", "Tafsir & Transliterasi", "Hadits Shahih", "99 Asmaul Husna", "12 Tema Tenang"],
+        zTag: "iOS & Android",
+        zTitle: "Zikra: Tasbih & Jadwal Sholat",
+        zDesc: "Penghitung dzikir cerdas dengan getaran haptik, jadwal sholat akurat beserta pengingat, dan kompas kiblat presisi.",
+        zChips: ["Tasbih Cerdas", "Jadwal Sholat", "Kompas Kiblat", "Target Harian"],
+        featTitle: "Dirancang untuk Khusyuk",
+        featSub: "Setiap detail disusun dengan penuh hormat",
+        features: [
+          ["01", "Mode Baca Layar Penuh", "Satu ketukan untuk tampilan mushaf bersih tanpa gangguan, lengkap dengan pengatur waktu tidur dan ukuran huruf fleksibel."],
+          ["02", "Sumber Terpercaya", "Terjemahan dan tafsir Al-Quran dari QuranEnc.com serta hadits shahih dari HadeethEnc.com (IslamHouse.com), gratis untuk semua."],
+          ["03", "Kartu Berbagi Elegan", "Simpan atau bagikan ayat, hadits, dan Asmaul Husna dalam tiga gaya kartu yang rapi."],
+          ["04", "Privasi Utama", "Tanpa akun dan tanpa pelacakan. Progres khatam, penanda, dan hitungan dzikir tersimpan aman di perangkat Anda."]
+        ],
+        sourcesTitle: "Sumber Konten Terpercaya",
+        sourcesDesc: "Terjemahan dan tafsir Al-Quran disediakan melalui QuranEnc.com, serta hadits shahih melalui HadeethEnc.com (IslamHouse.com).",
+        supportTitle: "Dukungan & Kontak",
+        supportDesc: "Punya masukan, pertanyaan, atau saran? Hubungi kami langsung melalui email.",
+        privTitle: "Privasi & Transparansi",
+        privDesc: "Tidak perlu akun pribadi. Baca Kebijakan Privasi lengkap kami dalam 5 bahasa untuk Zikra Quran dan Zikra Zikirmatik.",
+        privLink: "Baca Kebijakan Privasi →",
+        footerCopy: "© 2026 MAE Studio. Hak cipta dilindungi.",
+        fPriv: "Kebijakan Privasi",
+        fSupport: "Dukungan"
+      }
+    };
+
+    const SUPPORTED = ["tr", "en", "ar", "de", "id"];
+
+    function detectLang() {
+      const urlLang = new URLSearchParams(location.search).get("lang");
+      if (urlLang && SUPPORTED.includes(urlLang)) return urlLang;
+      const saved = localStorage.getItem("zikra_lang");
+      if (saved && SUPPORTED.includes(saved)) return saved;
+      const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+      return SUPPORTED.includes(nav) ? nav : "en";
+    }
+
+    function applyLang(lang) {
+      const c = COPY[lang] || COPY.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.title = c.title;
+      localStorage.setItem("zikra_lang", lang);
+
+      document.getElementById("t-eyebrow").textContent = c.eyebrow;
+      document.getElementById("t-hero-title").innerHTML = c.heroTitle;
+      document.getElementById("t-hero-sub").textContent = c.heroSub;
+      document.getElementById("t-cta-apps").textContent = c.ctaApps;
+      document.getElementById("t-cta-privacy").textContent = c.ctaPrivacy;
+      document.getElementById("t-apps-title").textContent = c.appsTitle;
+      document.getElementById("t-apps-sub").textContent = c.appsSub;
+      document.getElementById("t-q-tag").textContent = c.qTag;
+      document.getElementById("t-q-title").textContent = c.qTitle;
+      document.getElementById("t-q-desc").textContent = c.qDesc;
+      document.getElementById("t-q-chips").innerHTML = c.qChips.map(x => `<span class="chip">${x}</span>`).join("");
+      document.getElementById("t-z-tag").textContent = c.zTag;
+      document.getElementById("t-z-title").textContent = c.zTitle;
+      document.getElementById("t-z-desc").textContent = c.zDesc;
+      document.getElementById("t-z-chips").innerHTML = c.zChips.map(x => `<span class="chip">${x}</span>`).join("");
+      document.getElementById("t-feat-title").textContent = c.featTitle;
+      document.getElementById("t-feat-sub").textContent = c.featSub;
+      document.getElementById("t-features").innerHTML = c.features.map(([n, h, p]) =>
+        `<div class="feature-card"><div class="feature-num">${n}</div><h3>${h}</h3><p>${p}</p></div>`
+      ).join("");
+      document.getElementById("t-sources-title").textContent = c.sourcesTitle;
+      document.getElementById("t-sources-desc").textContent = c.sourcesDesc;
+      document.getElementById("t-support-title").textContent = c.supportTitle;
+      document.getElementById("t-support-desc").textContent = c.supportDesc;
+      document.getElementById("t-priv-title").textContent = c.privTitle;
+      document.getElementById("t-priv-desc").textContent = c.privDesc;
+      document.getElementById("t-priv-link").textContent = c.privLink;
+      document.getElementById("t-footer-copy").textContent = c.footerCopy;
+      document.getElementById("t-f-priv").textContent = c.fPriv;
+      document.getElementById("t-f-support").textContent = c.fSupport;
+
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      localStorage.setItem("zikra_theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.t === theme);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+    });
+    document.querySelectorAll(".theme-btn").forEach(btn => {
+      btn.addEventListener("click", () => applyTheme(btn.dataset.t));
+    });
+
+    applyTheme(localStorage.getItem("zikra_theme") || "ihram");
+    applyLang(detectLang());
+  </script>
 </body>
 </html>

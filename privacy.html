@@ -1,144 +1,330 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en" data-theme="ihram" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gizlilik Politikası - Zikra | MAE Studio</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔒</text></svg>">
-    <style>
-        :root {
-            --bg-primary: #0f141c;
-            --bg-secondary: #18202c;
-            --accent-gold: #e6b800;
-            --text-main: #f0f4f8;
-            --text-muted: #94a3b8;
-            --border-color: #263345;
-        }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-        body {
-            background-color: var(--bg-primary);
-            color: var(--text-main);
-            line-height: 1.7;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            color: var(--accent-gold);
-            text-decoration: none;
-            font-weight: 600;
-            margin-bottom: 24px;
-            font-size: 15px;
-        }
-        .back-link:hover {
-            text-decoration: underline;
-        }
-        h1 {
-            font-size: 32px;
-            color: #ffffff;
-            margin-bottom: 8px;
-        }
-        .date {
-            color: var(--text-muted);
-            font-size: 14px;
-            margin-bottom: 30px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 16px;
-        }
-        .card {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 24px;
-            margin-bottom: 24px;
-        }
-        h2 {
-            font-size: 20px;
-            color: var(--accent-gold);
-            margin-bottom: 12px;
-        }
-        p {
-            color: var(--text-muted);
-            margin-bottom: 12px;
-            font-size: 15px;
-        }
-        ul {
-            margin-left: 20px;
-            color: var(--text-muted);
-            font-size: 15px;
-            margin-bottom: 12px;
-        }
-        li {
-            margin-bottom: 6px;
-        }
-        footer {
-            text-align: center;
-            padding-top: 30px;
-            color: var(--text-muted);
-            font-size: 13px;
-            border-top: 1px solid var(--border-color);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Zikra | MAE Studio</title>
+  <link rel="icon" type="image/png" href="assets/zikra-quran-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600&family=Lora:wght@400;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root,
+    [data-theme="ihram"] {
+      --bg: #000000;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 255, 255, 0.08), transparent 70%);
+      --surface: rgba(20, 20, 23, 0.84);
+      --border: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.24);
+      --text: #F5F5F7;
+      --text-muted: #9B9BA3;
+      --primary: #FFFFFF;
+      --on-primary: #0A0A0B;
+      --accent: #D4AF37;
+      --pill-bg: rgba(255, 255, 255, 0.07);
+    }
+    [data-theme="inci"] {
+      --bg: #F6F5F0;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(184, 150, 74, 0.12), transparent 70%);
+      --surface: rgba(255, 255, 255, 0.9);
+      --border: rgba(20, 20, 24, 0.09);
+      --border-strong: rgba(20, 20, 24, 0.22);
+      --text: #161618;
+      --text-muted: #5F5E59;
+      --primary: #18181B;
+      --on-primary: #FFFFFF;
+      --accent: #A67C2E;
+      --pill-bg: rgba(20, 20, 24, 0.06);
+    }
+    [data-theme="zumrut"] {
+      --bg: #071A12;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.15), transparent 70%);
+      --surface: rgba(14, 41, 29, 0.84);
+      --border: rgba(212, 175, 55, 0.18);
+      --border-strong: rgba(212, 175, 55, 0.38);
+      --text: #F2F7F4;
+      --text-muted: #9AB8A9;
+      --primary: #D4AF37;
+      --on-primary: #071A12;
+      --accent: #E7C86B;
+      --pill-bg: rgba(212, 175, 55, 0.12);
+    }
+    [data-theme="gece"] {
+      --bg: #090E1A;
+      --bg-glow: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(226, 194, 117, 0.14), transparent 70%);
+      --surface: rgba(18, 26, 43, 0.84);
+      --border: rgba(226, 194, 117, 0.16);
+      --border-strong: rgba(226, 194, 117, 0.35);
+      --text: #F0F4FA;
+      --text-muted: #98A6BE;
+      --primary: #E2C275;
+      --on-primary: #090E1A;
+      --accent: #E2C275;
+      --pill-bg: rgba(226, 194, 117, 0.11);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--bg);
+      background-image: var(--bg-glow);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.72;
+      min-height: 100vh;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    html[dir="rtl"] body { font-family: 'Outfit', 'Amiri', -apple-system, BlinkMacSystemFont, sans-serif; }
+
+    .topbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border); }
+    .brand-wordmark { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600; line-height: 1; }
+    .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .control-group {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px; border-radius: 999px;
+      background: var(--pill-bg); border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 5px 10px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--primary); color: var(--on-primary); }
+    .theme-btn {
+      width: 22px; height: 22px; border-radius: 999px;
+      border: 2px solid transparent; cursor: pointer; padding: 0;
+    }
+    .theme-btn.active { border-color: var(--accent); }
+    .theme-btn[data-t="ihram"] { background: linear-gradient(135deg, #000 50%, #2a2a2e 50%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.28); }
+    .theme-btn[data-t="inci"] { background: linear-gradient(135deg, #F6F5F0 50%, #D9D5C9 50%); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.18); }
+    .theme-btn[data-t="zumrut"] { background: linear-gradient(135deg, #071A12 50%, #D4AF37 50%); }
+    .theme-btn[data-t="gece"] { background: linear-gradient(135deg, #090E1A 50%, #E2C275 50%); }
+
+    .container { max-width: 860px; margin: 0 auto; padding: 36px 20px 60px; }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .back-link:hover { text-decoration: underline; }
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(28px, 5vw, 38px);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    html[dir="rtl"] h1 { font-family: 'Amiri', serif; font-size: 40px; }
+    .meta {
+      color: var(--text-muted);
+      font-size: 13.5px;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 19px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    html[dir="rtl"] .card h2 { font-family: 'Amiri', serif; font-size: 23px; }
+    .card p, .card li { color: var(--text-muted); font-size: 14.5px; margin-bottom: 8px; }
+    .card ul { padding-inline-start: 20px; margin-bottom: 6px; }
+    .card a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .card a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding-top: 28px;
+      margin-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <a href="index.html" class="back-link">← Ana Sayfaya Dön</a>
-        <h1>Gizlilik Politikası (Privacy Policy)</h1>
-        <p class="date">Son Güncelleme: 16 Ekim 2026</p>
-
-        <div class="card">
-            <h2>1. Genel Bakış</h2>
-            <p><strong>MAE Studio</strong> tarafından geliştirilen <strong>Zikra</strong> uygulaması, kullanıcıların gizliliğine ve kişisel verilerinin güvenliğine en üst düzeyde saygı duyar. Bu Gizlilik Politikası, uygulamamızı kullandığınızda verilerinizin nasıl işlendiğini açıklamaktadır.</p>
+  <div class="topbar-wrap">
+    <nav class="topbar">
+      <a class="brand" href="index.html">
+        <img src="assets/zikra-quran-icon.png" alt="Zikra">
+        <span class="brand-wordmark">zikra</span>
+      </a>
+      <div class="controls">
+        <div class="control-group" aria-label="Language">
+          <button class="lang-btn" data-lang="tr">TR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">العربية</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+          <button class="lang-btn" data-lang="id">ID</button>
         </div>
-
-        <div class="card">
-            <h2>2. Toplanmayan Veriler (Kişisel Bilgiler)</h2>
-            <p>Zikra uygulaması herhangi bir üyelik veya hesap oluşturma gerektirmez. Uygulamamız:</p>
-            <ul>
-                <li>Ad, soyad, e-posta adresi, telefon numarası toplamaz.</li>
-                <li>Kimlik bilgilerinizi veya rehberinizi kaydetmez.</li>
-                <li>Cihazınızdaki fotoğraflara, dosyalara veya mikrofonunuza erişmez.</li>
-            </ul>
+        <div class="control-group" aria-label="Theme">
+          <button class="theme-btn" data-t="ihram" title="Ihram"></button>
+          <button class="theme-btn" data-t="inci" title="Pearl"></button>
+          <button class="theme-btn" data-t="zumrut" title="Emerald"></button>
+          <button class="theme-btn" data-t="gece" title="Midnight"></button>
         </div>
+      </div>
+    </nav>
+  </div>
 
-        <div class="card">
-            <h2>3. Konum Bilgisi ve Kullanımı</h2>
-            <p>Uygulama, namaz (ezan) vakitlerini bulunduğunuz şehre/noktaya göre doğru hesaplayabilmek ve Kıble yönünü doğru tespit edebilmek için konum izni talep edebilir.</p>
-            <ul>
-                <li>Konum bilginiz <strong>yalnızca cihazınızın üzerinde anlık olarak işlenir</strong>.</li>
-                <li>Konum geçmişiniz hiçbir harici sunucuya aktarılmaz, satılmaz veya üçüncü taraflarla paylaşılmaz.</li>
-            </ul>
-        </div>
+  <main class="container">
+    <a class="back-link" href="index.html" id="p-back"></a>
+    <h1 id="p-title"></h1>
+    <p class="meta" id="p-meta"></p>
+    <div id="p-sections"></div>
+    <footer><p id="p-footer"></p></footer>
+  </main>
 
-        <div class="card">
-            <h2>4. Veri Depolama ve Sayaçlar</h2>
-            <p>Çektiğiniz zikirlerin sayıları, günlük hedefleriniz ve belirlediğiniz uygulama tercihleri yalnızca kendi telefonunuzun dahili hafızasında (yerel veritabanında) saklanır. Uygulamayı sildiğinizde bu yerel veriler cihazınızdan tamamen kaldırılır.</p>
-        </div>
+  <script>
+    const PRIVACY = {
+      en: {
+        title: "Privacy Policy",
+        back: "← Back to Home",
+        meta: "Last Updated: December 2026 · Applies to Zikra Quran & Zikra Zikirmatik (MAE Studio)",
+        footer: "© 2026 MAE Studio. All rights reserved.",
+        sections: [
+          ["1. Overview", "MAE Studio respects your privacy. This Privacy Policy explains how Zikra Quran and Zikra Zikirmatik handle data when you use our mobile applications."],
+          ["2. No Personal Account or Personal Data", "Our apps do not require registration or login. We do not collect your name, email address, phone number, contacts, or personal identity."],
+          ["3. Local-Only App Data", "Your Quran reading progress (Khatm), bookmarks, theme and font preferences, and dhikr counters are stored exclusively on your device's local storage. Uninstalling the app removes this local data."],
+          ["4. Permissions", "Zikra Quran does not request location, camera, or microphone access. Photo library write access is requested only when you choose to save a shareable verse, Hadith, or Asma ul Husna card. In Zikra Zikirmatik, location is processed solely on-device for prayer times and Qibla direction and is never transmitted to our servers."],
+          ["5. Advertising (Google AdMob) & In-App Purchases", "Free versions display ads powered by Google AdMob, which may process non-personal technical signals (such as approximate location, device identifiers, and diagnostics) to serve ads and prevent fraud. We do not track you across other apps or websites. Optional ad-removal purchases are processed securely by Apple App Store / Google Play; we never see your payment details. Learn more in <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Google's Privacy Policy</a>."],
+          ["6. Trusted Content Sources", "Quran translations and Tafsir are fetched from QuranEnc.com and authentic Hadiths from HadeethEnc.com (IslamHouse.com), presented faithfully and free of charge."],
+          ["7. Contact", "If you have any questions about this policy, please contact MAE Studio at <a href='mailto:maecrafty@gmail.com'>maecrafty@gmail.com</a>."]
+        ]
+      },
+      tr: {
+        title: "Gizlilik Politikası",
+        back: "← Ana Sayfaya Dön",
+        meta: "Son Güncelleme: Aralık 2026 · Zikra Kur'an ve Zikra Zikirmatik (MAE Studio) için geçerlidir",
+        footer: "© 2026 MAE Studio. Tüm hakları saklıdır.",
+        sections: [
+          ["1. Genel Bakış", "MAE Studio olarak gizliliğinize en üst düzeyde önem veriyoruz. Bu politika, Zikra Kur'an ve Zikra Zikirmatik uygulamalarını kullandığınızda verilerinizin nasıl işlendiğini açıklar."],
+          ["2. Toplanmayan Kişisel Veriler", "Uygulamalarımız üyelik veya giriş gerektirmez. Ad, soyad, e-posta, telefon numarası, rehber veya kimlik bilgisi toplamayız."],
+          ["3. Yalnızca Cihazda Saklanan Veriler", "Kur'an hatim ilerlemeniz, yer imleriniz, tema/yazı tipi tercihleriniz ve zikir sayaçlarınız yalnızca kendi cihazınızın yerel hafızasında saklanır. Uygulamayı sildiğinizde bu veriler cihazınızdan kaldırılır."],
+          ["4. İzinler", "Zikra Kur'an konum, kamera veya mikrofon izni istemez. Galeriye kaydetme izni yalnızca siz bir ayet, hadis veya Esmaül Hüsna kartını indirmek istediğinizde istenir. Zikra Zikirmatik'te konum verisi yalnızca namaz vakitleri ve Kıble yönü için cihazınızda anlık işlenir ve sunuculara aktarılmaz."],
+          ["5. Reklamlar (Google AdMob) & Uygulama İçi Satın Alma", "Ücretsiz sürümde Google AdMob reklamları gösterilir. Google AdMob reklam sunumu ve dolandırıcılık önleme için kişisel kimliğe bağlı olmayan teknik verileri (yaklaşık konum, cihaz tanımlayıcısı, tanılama) işleyebilir; uygulamalar arası takip yapılmaz. İsteğe bağlı reklam kaldırma satın alımı tamamen Apple App Store / Google Play tarafından işlenir; ödeme bilgilerinizi görmeyiz. Detaylar için <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Google Gizlilik Politikası</a>."],
+          ["6. İçerik Kaynakları", "Kur'an mealleri ve tefsirler QuranEnc.com, sahih hadisler ise HadeethEnc.com (IslamHouse.com) üzerinden ücretsiz ve aslına sadık şekilde sunulur."],
+          ["7. İletişim", "Her türlü soru ve talebiniz için MAE Studio ile iletişime geçebilirsiniz: <a href='mailto:maecrafty@gmail.com'>maecrafty@gmail.com</a>"]
+        ]
+      },
+      ar: {
+        title: "سياسة الخصوصية",
+        back: "العودة إلى الرئيسية ←",
+        meta: "آخر تحديث: ديسمبر 2026 · تنطبق على ذكرى القرآن وذكرى المسبحة (MAE Studio)",
+        footer: "© 2026 MAE Studio. جميع الحقوق محفوظة.",
+        sections: [
+          ["1. نظرة عامة", "تحترم MAE Studio خصوصيتك بالكامل. توضح هذه السياسة كيفية التعامل مع البيانات عند استخدام تطبيقي ذكرى القرآن وذكرى المسبحة."],
+          ["2. لا حسابات ولا بيانات شخصية", "لا تتطلب تطبيقاتنا إنشاء حساب أو تسجيل دخول. لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك."],
+          ["3. تخزين محلي فقط", "يتم حفظ تقدم ختمة القرآن، الإشارات المرجعية، السمات، تفضيلات الخط، وعدد الأذكار على جهازك فقط. عند حذف التطبيق تُحذف هذه البيانات تلقائياً."],
+          ["4. الأذونات", "لا يطلب تطبيق ذكرى القرآن إذن الموقع أو الكاميرا أو الميكروفون. يُطلب إذن حفظ الصور فقط عند اختيارك حفظ بطاقة آية أو حديث. في تطبيق ذكرى المسبحة يُستخدم الموقع محلياً فقط لحساب مواقيت الصلاة والقبلة."],
+          ["5. الإعلانات (Google AdMob) والمشتريات", "تعرض النسخة المجانية إعلانات عبر Google AdMob والتي قد تعالج بيانات تقنية غير مرتبطة بهويتك لتقديم الإعلانات ومنع الاحتيال دون تتبع عبر التطبيقات. تتم عمليات إزالة الإعلانات الاختيارية بأمان عبر متجر Apple / Google. راجع <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>سياسة خصوصية Google</a>."],
+          ["6. مصادر المحتوى", "تُعرض ترجمات القرآن والتفاسير عبر QuranEnc.com والأحاديث الصحيحة عبر HadeethEnc.com (IslamHouse.com) مجاناً وبأمانة."],
+          ["7. التواصل", "لأي استفسار حول هذه السياسة، تواصل معنا عبر: <a href='mailto:maecrafty@gmail.com'>maecrafty@gmail.com</a>"]
+        ]
+      },
+      de: {
+        title: "Datenschutzerklärung",
+        back: "← Zurück zur Startseite",
+        meta: "Stand: Dezember 2026 · Gilt für Zikra Quran & Zikra Zikirmatik (MAE Studio)",
+        footer: "© 2026 MAE Studio. Alle Rechte vorbehalten.",
+        sections: [
+          ["1. Überblick", "MAE Studio respektiert deine Privatsphäre. Diese Datenschutzerklärung erläutert, wie Zikra Quran und Zikra Zikirmatik Daten verarbeiten."],
+          ["2. Keine Konten & keine personenbezogenen Daten", "Unsere Apps erfordern keine Registrierung. Wir erfassen weder Namen, E-Mail-Adressen, Telefonnummern noch Kontakte."],
+          ["3. Nur lokale Speicherung", "Dein Koran-Lesefortschritt, Lesezeichen, Theme- und Schrifteinstellungen sowie Dhikr-Zähler werden ausschließlich lokal auf deinem Gerät gespeichert."],
+          ["4. Berechtigungen", "Zikra Quran fordert keinen Standort-, Kamera- oder Mikrofonzugriff an. Speicherzugriff für Bilder wird nur angefragt, wenn du eine Karte in deiner Galerie speicherst. In Zikra Zikirmatik wird der Standort ausschließlich lokal für Gebetszeiten und Qibla genutzt."],
+          ["5. Werbung (Google AdMob) & In-App-Käufe", "Kostenlose Versionen zeigen Werbung über Google AdMob an, das nicht-personenbezogene technische Signale (ungefährer Standort, Gerätekennungen, Diagnose) verarbeitet. Es findet kein App-übergreifendes Tracking statt. Optionale Käufe zur Werbeentfernung laufen sicher über Apple App Store / Google Play. Mehr dazu in der <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Google-Datenschutzerklärung</a>."],
+          ["6. Inhaltsquellen", "Koranübersetzungen und Tafsir stammen von QuranEnc.com, authentische Hadithe von HadeethEnc.com (IslamHouse.com)."],
+          ["7. Kontakt", "Bei Fragen erreichst du MAE Studio unter <a href='mailto:maecrafty@gmail.com'>maecrafty@gmail.com</a>."]
+        ]
+      },
+      id: {
+        title: "Kebijakan Privasi",
+        back: "← Kembali ke Beranda",
+        meta: "Pembaruan Terakhir: Desember 2026 · Berlaku untuk Zikra Quran & Zikra Zikirmatik (MAE Studio)",
+        footer: "© 2026 MAE Studio. Hak cipta dilindungi.",
+        sections: [
+          ["1. Ringkasan", "MAE Studio sangat menghormati privasi Anda. Kebijakan ini menjelaskan bagaimana Zikra Quran dan Zikra Zikirmatik menangani data saat Anda menggunakan aplikasi kami."],
+          ["2. Tanpa Akun & Tanpa Data Pribadi", "Aplikasi kami tidak memerlukan pendaftaran atau login. Kami tidak mengumpulkan nama, email, nomor telepon, atau kontak Anda."],
+          ["3. Penyimpanan Lokal Saja", "Progres bacaan Al-Quran (Khatam), penanda, pengaturan tema/huruf, dan hitungan dzikir disimpan sepenuhnya di penyimpanan lokal perangkat Anda."],
+          ["4. Izin Aplikasi", "Zikra Quran tidak meminta izin lokasi, kamera, atau mikrofon. Izin penyimpanan galeri hanya diminta saat Anda menyimpan kartu ayat atau hadits. Di Zikra Zikirmatik, lokasi hanya diproses di perangkat untuk jadwal sholat dan arah kiblat."],
+          ["5. Iklan (Google AdMob) & Pembelian Dalam Aplikasi", "Versi gratis menampilkan iklan melalui Google AdMob yang dapat memproses data teknis non-pribadi (lokasi perkiraan, pengenal perangkat, diagnostik) tanpa pelacakan lintas aplikasi. Pembelian opsional hapus iklan diproses aman oleh Apple App Store / Google Play. Lihat <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Kebijakan Privasi Google</a>."],
+          ["6. Sumber Konten", "Terjemahan dan tafsir Al-Quran bersumber dari QuranEnc.com serta hadits shahih dari HadeethEnc.com (IslamHouse.com), disajikan gratis dan akurat."],
+          ["7. Kontak", "Jika ada pertanyaan mengenai kebijakan ini, hubungi MAE Studio di <a href='mailto:maecrafty@gmail.com'>maecrafty@gmail.com</a>."]
+        ]
+      }
+    };
 
-        <div class="card">
-            <h2>5. Reklam Hizmetleri (Google AdMob)</h2>
-            <p>Uygulamamızın ücretsiz sunulabilmesi amacıyla Google AdMob reklam altyapısı kullanılmaktadır. Google AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklam gösterimi için anonim cihaz tanımlayıcıları kullanabilir. Google'ın veri kullanım politikalarını incelemek için <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--accent-gold);">Google Gizlilik Politikası</a> sayfasını ziyaret edebilirsiniz.</p>
-        </div>
+    const SUPPORTED = ["tr", "en", "ar", "de", "id"];
 
-        <div class="card">
-            <h2>6. İletişim ve Destek</h2>
-            <p>Bu politika veya Zikra uygulamasıyla ilgili her türlü soru, görüş veya hak talepleriniz için bizimle iletişime geçebilirsiniz:</p>
-            <p><strong>Geliştirici:</strong> MAE Studio<br>
-            <strong>E-posta:</strong> <a href="mailto:maecrafty@gmail.com" style="color: var(--accent-gold);">maecrafty@gmail.com</a></p>
-        </div>
+    function detectLang() {
+      const urlLang = new URLSearchParams(location.search).get("lang");
+      if (urlLang && SUPPORTED.includes(urlLang)) return urlLang;
+      const saved = localStorage.getItem("zikra_lang");
+      if (saved && SUPPORTED.includes(saved)) return saved;
+      const nav = (navigator.language || "en").slice(0, 2).toLowerCase();
+      return SUPPORTED.includes(nav) ? nav : "en";
+    }
 
-        <footer>
-            <p>© 2026 MAE Studio. Tüm hakları saklıdır.</p>
-        </footer>
-    </div>
+    function applyLang(lang) {
+      const p = PRIVACY[lang] || PRIVACY.en;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.title = p.title + " — Zikra | MAE Studio";
+      localStorage.setItem("zikra_lang", lang);
+      document.getElementById("p-back").textContent = p.back;
+      document.getElementById("p-title").textContent = p.title;
+      document.getElementById("p-meta").textContent = p.meta;
+      document.getElementById("p-footer").textContent = p.footer;
+      document.getElementById("p-sections").innerHTML = p.sections.map(([h, body]) =>
+        `<section class="card"><h2>${h}</h2><p>${body}</p></section>`
+      ).join("");
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      localStorage.setItem("zikra_theme", theme);
+      document.querySelectorAll(".theme-btn").forEach(b => b.classList.toggle("active", b.dataset.t === theme));
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+    document.querySelectorAll(".theme-btn").forEach(b => b.addEventListener("click", () => applyTheme(b.dataset.t)));
+
+    applyTheme(localStorage.getItem("zikra_theme") || "ihram");
+    applyLang(detectLang());
+  </script>
 </body>
 </html>
